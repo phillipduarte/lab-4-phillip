@@ -1,0 +1,15 @@
+reactive_node:
+  ros__parameters:
+    use_sim_time: true
+
+disparity_extender_node:
+  ros__parameters:
+    use_sim_time: true
+    car_width: 0.40
+    disparity_threshold: 0.30
+    max_range: 10.0
+    max_speed: 3.0
+    min_speed: 0.5
+    full_speed_distance: 3.0
+    stop_distance: 0.3
+    safe_side_distance: 0.3

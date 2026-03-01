@@ -1,0 +1,11 @@
+disparity_extender_node:
+  ros__parameters:
+    use_sim_time: true
+    car_width: 0.7
+    disparity_threshold: 0.10
+    max_range: 10.0
+    max_speed: 0.25
+    min_speed: 0.25
+    full_speed_distance: 2.0
+    stop_distance: 0.5
+    safe_side_distance: 0.5
